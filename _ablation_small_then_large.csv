@@ -1,0 +1,9 @@
+﻿피처세트,모델,평가,Recall,Precision,F1,FPR,PR-AUC,ROC-AUC,threshold,목표충족
+핵심3,Logistic Regression,t=0.5,0.8734,0.0317,0.0611,0.1556,0.2057,0.9432,0.5,False
+핵심3,Logistic Regression,목표근접,0.7362,0.0792,0.1431,0.0498,0.2057,0.9432,0.669,False
+핵심3,Random Forest,t=0.5,0.9605,0.1969,0.3267,0.0228,0.779,0.9958,0.5,True
+핵심3,Random Forest,목표근접,0.7988,0.6771,0.7329,0.0022,0.779,0.9958,0.939,False
+핵심3+small_then_large,Logistic Regression,t=0.5,0.8863,0.0331,0.0639,0.1506,0.2003,0.9443,0.5,False
+핵심3+small_then_large,Logistic Regression,목표근접,0.7371,0.0783,0.1416,0.0505,0.2003,0.9443,0.665,False
+핵심3+small_then_large,Random Forest,t=0.5,0.9596,0.2133,0.3491,0.0206,0.7852,0.9956,0.5,True
+핵심3+small_then_large,Random Forest,목표근접,0.8006,0.6866,0.7392,0.0021,0.7852,0.9956,0.937,True

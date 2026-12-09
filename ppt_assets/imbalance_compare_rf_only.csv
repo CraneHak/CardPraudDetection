@@ -1,0 +1,4 @@
+﻿모델,불균형대응,Recall,FPR,PR-AUC,threshold,목표충족
+Random Forest,smote,0.7988,0.0022,0.779,0.939,False
+Random Forest,class_weight,0.7984,0.0021,0.8013,0.935,False
+Random Forest,both,0.8011,0.0022,0.7831,0.943,True

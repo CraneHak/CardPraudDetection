@@ -1,0 +1,4 @@
+﻿모델,평가,threshold,Recall,Precision,FPR,PR-AUC,목표충족
+Logistic Regression,목표근접,0.669,0.7362,0.0792,0.0498,0.2057,False
+Random Forest,목표근접,0.939,0.7988,0.6771,0.0022,0.779,False
+LightGBM,목표근접,0.97,0.7997,0.689,0.0021,0.8225,False

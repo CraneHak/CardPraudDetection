@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+# Kaggle 원본 데이터 (약 500MB): README의 링크에서 받으세요
+fraudTrain.csv
+fraudTest.csv
